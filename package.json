@@ -1,0 +1,16 @@
+{
+  "name": "skillsctl",
+  "version": "0.1.0",
+  "description": "Unified skills registry CLI for Codex, Claude Code, and Cursor",
+  "type": "module",
+  "bin": {
+    "skillsctl": "./bin/skillsctl.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./bin/skillsctl.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

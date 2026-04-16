@@ -1,0 +1,54 @@
+{
+  "formatVersion": 1,
+  "name": "skillsctl-example-registry",
+  "generatedAt": "2026-04-16T00:00:00.000Z",
+  "skills": [
+    {
+      "id": "sample-codex-helper",
+      "name": "Sample Codex Helper",
+      "version": "1.0.0",
+      "description": "Example skill distributed to all supported adapters.",
+      "root": "skills/sample-codex-helper",
+      "entryFiles": [
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "checksum": "sha256:sample-codex-helper-v1",
+      "targets": [
+        {
+          "target": "codex",
+          "destination": "{skillsDir}/{id}"
+        },
+        {
+          "target": "claude",
+          "destination": "{skillsDir}/{id}"
+        },
+        {
+          "target": "cursor",
+          "destination": "{skillsDir}/{id}"
+        }
+      ]
+    },
+    {
+      "id": "sample-review-checklist",
+      "name": "Sample Review Checklist",
+      "version": "1.0.0",
+      "description": "Example review skill for validation and status output.",
+      "root": "skills/sample-review-checklist",
+      "entryFiles": [
+        "SKILL.md"
+      ],
+      "checksum": "sha256:sample-review-checklist-v1",
+      "targets": [
+        {
+          "target": "codex",
+          "destination": "{skillsDir}/{id}"
+        },
+        {
+          "target": "claude",
+          "destination": "{skillsDir}/{id}"
+        }
+      ]
+    }
+  ]
+}
